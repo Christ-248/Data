@@ -1,0 +1,89 @@
+{
+  "draft": true,
+  "full_computational_reproduction": false,
+  "supplied_files_staged": 34,
+  "associated_manuscript_title": "Temporal resolution and technology-ranking stability in operational electricity carbon accounting: Evidence from three European electricity systems",
+  "manifest_presence": {
+    "acquisition_manifest.csv": {
+      "total": 6,
+      "present": 0,
+      "hash_pass": 0
+    },
+    "archive_manifest.csv": {
+      "total": 6,
+      "present": 0,
+      "hash_pass": 0
+    },
+    "support_source_manifest.csv": {
+      "total": 6,
+      "present": 2,
+      "hash_pass": 2
+    },
+    "raw_evidence_manifest.csv": {
+      "total": 43,
+      "present": 1,
+      "hash_pass": 1
+    }
+  },
+  "blocked_components": [
+    "frozen_scenarios",
+    "derived_technology_inputs",
+    "complete_results",
+    "validation_gates",
+    "supplementary_S1_S5",
+    "clean_room_test",
+    "scientific_version_reconciliation",
+    "master_archive_payloads_for_round3_verification",
+    "revision3_upstream_inputs_for_script_execution",
+    "complete_analysis_lineage_and_baseline_code",
+    "revision4_and_validation_gate_inputs",
+    "revision6_native_npz_ev_weather_loss_payloads",
+    "revision6_hourly_enclosure_output",
+    "final_artwork_and_generation_scripts"
+  ],
+  "supplementary_integration_date": "2026-12-23",
+  "supplementary_files_received": 15,
+  "supplementary_public_manifest_payload_entries": 90,
+  "supplementary_manifest_checksum_consistency": "PASS: 90 matching paths and hashes",
+  "supplementary_attached_payload_hash_matches": 13,
+  "supplementary_python_syntax": "PASS: 4 scripts",
+  "master_archive_rebuild_possible_from_this_package": false,
+  "scientific_version_conflict": true,
+  "scientific_version_conflict_description": "Supplementary status reports zero admitted network-years and no empirical results; current manuscript reports numerical empirical findings. Author reconciliation required.",
+  "final_supplementary_S1_S5_present": false,
+  "revision3_files_received": 6,
+  "revision3_python_syntax": "PASS: 2 scripts",
+  "revision3_heat_pump_formula_checks": "PASS: 20 rows, 10 zones, two emitters",
+  "revision3_diagnostic_coverage_checks": "PASS: 6 rows; all admitted=False",
+  "revision3_source_identities_match_public_manifest": true,
+  "revision3_scripts_executed": false,
+  "revision3_execution_blockers": [
+    "When2Heat candidate CSV.GZ",
+    "proposed input freeze JSON",
+    "DE/PL/FR upstream diagnostic ledgers"
+  ],
+  "revision6_network_files_received": 11,
+  "r11_artwork_verification_files_received": 1,
+  "conditional_network_analysis_code_present": true,
+  "conditional_empirical_results_present": true,
+  "physically_admitted_network_years": 0,
+  "revision6_table_level_verification": "PASS: all checks",
+  "revision6_full_source_rerun": false,
+  "revision6_no_loss_96": {
+    "stable_electric": 68,
+    "indeterminate": 28
+  },
+  "revision6_pooled_loss_96": {
+    "stable_electric": 62,
+    "indeterminate": 34
+  },
+  "revision6_primary_128": {
+    "strict_reversals": 0,
+    "certified": 126
+  },
+  "revision6_missing_outputs": [
+    "network_hourly_enclosures.csv.gz"
+  ],
+  "r11_artwork_independently_verified": false,
+  "scientific_version_clarification": "Revision 6 supports conditional empirical outputs while all observed-network admission flags remain false. Earlier no-empirical-results wording must be narrowed or reconciled by the authors."
+}
